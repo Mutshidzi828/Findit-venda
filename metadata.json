@@ -1,0 +1,6 @@
+{
+  "name": "FindIt Venda - Lost & Found",
+  "description": "Community lost and found platform for Venda, Limpopo helping residents reunite with lost IDs, phones, school cards, keys, wallets, bags, and pets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
